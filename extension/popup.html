@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body {
+      margin: 0;
+      width: 340px;
+      background: #0b1020;
+      color: #e8ecf5;
+      font-family: Segoe UI, Arial, sans-serif;
+    }
+    .wrap { padding: 14px; }
+    .title { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
+    .sub {
+      color: #9aa8c7;
+      font-size: 12px;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+    button {
+      width: 100%;
+      background: #1b2a52;
+      color: #fff;
+      border: 1px solid #2d4170;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 8px;
+    }
+    button:hover { background: #243766; }
+    .chip {
+      display: inline-block;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: #121a33;
+      border: 1px solid #223054;
+      font-size: 11px;
+      margin-bottom: 10px;
+    }
+    .status {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #cfd7ea;
+      min-height: 42px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="title">Atlas Signal</div>
+    <div class="sub">Detects business-like pages and pings Atlas automatically.</div>
+    <div id="conn" class="chip">Checking...</div>
+    <button id="refresh">Refresh Signal</button>
+    <div id="status" class="status">Ready.</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
