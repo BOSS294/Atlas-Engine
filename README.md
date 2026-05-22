@@ -5,7 +5,7 @@
 <h1 align="center">Atlas Engine</h1>
 <p align="center"><strong>Business lead generation, lead intelligence, and local business data enrichment platform</strong></p>
 <p align="center">Python desktop app + scraping engine + local database + browser signals</p>
-
+<p align="center">[THE SYSTEM IS STILL UNDER DEVELOPEMENT]</p>
 <p align="center">
   <a href="https://github.com/privonixtechnologies/Atlas-Engine/blob/main/LICENSE">
     <img src="https://img.shields.io/github/license/privonixtechnologies/Atlas-Engine?style=flat-square" alt="License">
